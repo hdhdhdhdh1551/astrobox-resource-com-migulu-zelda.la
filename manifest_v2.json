@@ -1,53 +1,53 @@
 {
-  "item": {
-    "id": "com.migulu.zelda.la",
-    "restype": "quick_app",
-    "name": "塞尔达传说 织梦岛",
-    "description": "我把《塞尔达传说：织梦岛》搬到了小米手环上，只做 9 Pro 和 10 Pro 的方屏。林克在可可洛特岛醒来，从玛琳家出发，梅贝村、尾巴洞窟一路打过去，方向键加 A/B 键操作，目标提示和小地图都有。\n\n存档做了 5 个手动槽，自动存档也保留，关掉游戏下次接着玩。\n\n这是粉丝移植的非官方项目，《塞尔达传说：织梦岛》相关名称、角色及美术作品的知识产权归原权利人任天堂所有，与 AstroBox、小米及其他设备厂商无关。玩的时候遇到问题，来 QQ 群 590248751 找我。",
-    "preview": [
-      "media/preview1.jpg",
-      "media/preview2.jpg",
-      "media/preview3.jpg",
-      "media/preview4.jpg",
-      "media/preview5.jpg",
-      "media/preview6.jpg",
-      "media/preview7.jpg"
-    ],
-    "icon": "media/icon.png",
-    "cover": "media/cover.jpg",
-    "author": [
-      {
-        "name": "bandbbs_2198485",
-        "bindABAccount": true
-      }
-    ]
-  },
-  "links": [],
-  "downloads": {
-    "xmb9p": {
-      "version": "1.0.8",
-      "file_name": "downloads/com.migulu.zelda.la.release.1.0.8.rpk",
-      "versionCode": 9,
-      "updatelogs": [
-        {
-          "version": "1.0.8",
-          "content": "首发：织梦岛完整移植到小米手环 9 Pro / 10 Pro，5 槽手动存档加自动存档"
-        }
-      ]
-    },
-    "xmb10p": {
-      "version": "1.0.8",
-      "file_name": "downloads/com.migulu.zelda.la.release.1.0.8.rpk",
-      "versionCode": 9,
-      "updatelogs": [
-        {
-          "version": "1.0.8",
-          "content": "首发：织梦岛完整移植到小米手环 9 Pro / 10 Pro，5 槽手动存档加自动存档"
-        }
-      ]
+ "item": {
+  "id": "com.migulu.zelda.la",
+  "restype": "quick_app",
+  "name": "塞尔达传说 织梦岛",
+  "description": "我把《塞尔达传说：织梦岛》完整搬到了小米手环上，只做 9 Pro 和 10 Pro 的方屏。8 个迷宫加结局，从玛琳家出发，梅贝村、尾巴洞窟一路打到最后，方向键加 A/B 键操作，目标提示和小地图都有。\n\n存档做了 5 个手动槽，自动存档也保留，关掉游戏下次接着玩。\n\n这是粉丝移植的非官方项目，《塞尔达传说：织梦岛》相关名称、角色及美术作品的知识产权归原权利人任天堂所有，与 AstroBox、小米及其他设备厂商无关。玩的时候遇到问题，来 QQ 群 590248751 找我。",
+  "preview": [
+   "media/preview1.jpg",
+   "media/preview2.jpg",
+   "media/preview3.jpg",
+   "media/preview4.jpg",
+   "media/preview5.jpg",
+   "media/preview6.jpg",
+   "media/preview7.jpg"
+  ],
+  "icon": "media/icon.png",
+  "cover": "media/cover.jpg",
+  "author": [
+   {
+    "name": "bandbbs_2198485",
+    "bindABAccount": true
+   }
+  ]
+ },
+ "links": [],
+ "downloads": {
+  "xmb9p": {
+   "version": "1.1.0",
+   "file_name": "downloads/com.migulu.zelda.la.release.1.1.0.rpk",
+   "versionCode": 10,
+   "updatelogs": [
+    {
+     "version": "1.1.0",
+     "content": "完整版：8 个迷宫加结局，只适配小米手环 9 Pro / 10 Pro 方屏，5 槽手动存档加自动存档"
     }
+   ]
   },
-  "ext": {
-    "enableAstroBoxCreatorFeatures": true
+  "xmb10p": {
+   "version": "1.1.0",
+   "file_name": "downloads/com.migulu.zelda.la.release.1.1.0.rpk",
+   "versionCode": 10,
+   "updatelogs": [
+    {
+     "version": "1.1.0",
+     "content": "完整版：8 个迷宫加结局，只适配小米手环 9 Pro / 10 Pro 方屏，5 槽手动存档加自动存档"
+    }
+   ]
   }
+ },
+ "ext": {
+  "enableAstroBoxCreatorFeatures": true
+ }
 }
